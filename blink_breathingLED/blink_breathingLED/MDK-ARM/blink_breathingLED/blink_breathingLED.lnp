@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"blink_breathingled\startup_stm32f103xb.o"
+"blink_breathingled\main.o"
+"blink_breathingled\stm32f1xx_it.o"
+"blink_breathingled\stm32f1xx_hal_msp.o"
+"blink_breathingled\stm32f1xx_hal_gpio_ex.o"
+"blink_breathingled\stm32f1xx_hal_tim.o"
+"blink_breathingled\stm32f1xx_hal_tim_ex.o"
+"blink_breathingled\stm32f1xx_hal.o"
+"blink_breathingled\stm32f1xx_hal_rcc.o"
+"blink_breathingled\stm32f1xx_hal_rcc_ex.o"
+"blink_breathingled\stm32f1xx_hal_gpio.o"
+"blink_breathingled\stm32f1xx_hal_dma.o"
+"blink_breathingled\stm32f1xx_hal_cortex.o"
+"blink_breathingled\stm32f1xx_hal_pwr.o"
+"blink_breathingled\stm32f1xx_hal_flash.o"
+"blink_breathingled\stm32f1xx_hal_flash_ex.o"
+"blink_breathingled\stm32f1xx_hal_exti.o"
+"blink_breathingled\system_stm32f1xx.o"
+--strict --scatter "blink_breathingLED\blink_breathingLED.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "blink_breathingLED.map" -o blink_breathingLED\blink_breathingLED.axf
