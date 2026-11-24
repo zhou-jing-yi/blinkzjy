@@ -4,6 +4,8 @@
 "blink_button\stm32f1xx_it.o"
 "blink_button\stm32f1xx_hal_msp.o"
 "blink_button\stm32f1xx_hal_gpio_ex.o"
+"blink_button\stm32f1xx_hal_tim.o"
+"blink_button\stm32f1xx_hal_tim_ex.o"
 "blink_button\stm32f1xx_hal.o"
 "blink_button\stm32f1xx_hal_rcc.o"
 "blink_button\stm32f1xx_hal_rcc_ex.o"
