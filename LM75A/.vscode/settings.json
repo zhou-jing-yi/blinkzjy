@@ -1,0 +1,6 @@
+{
+    "stm32-for-vscode.openOCDPath": false,
+    "stm32-for-vscode.makePath": false,
+    "stm32-for-vscode.armToolchainPath": false,
+    "C_Cpp.default.compilerPath": "e:\\Keil.STM32F1xx_DFP.2.2.0.pack"
+}
